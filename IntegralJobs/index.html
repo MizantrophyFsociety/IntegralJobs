@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Integral Jobs - Кадровое агентство</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <i class="fas fa-cubes"></i>
+                    <span>Integral<span class="logo-accent">Jobs</span></span>
+                </a>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="active">Главная</a></li>
+                    <!-- Убран пункт "Для соискателей" -->
+                    <li><a href="#process">О нас</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+                <button class="login-btn" id="loginBtn">
+                    <i class="fas fa-user"></i> Личный кабинет
+                </button>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2><i class="fas fa-lock"></i> Вход в систему</h2>
+            <form id="loginForm">
+                <div class="input-group">
+                    <label for="email"><i class="fas fa-envelope"></i> Email</label>
+                    <input type="email" id="email" placeholder="ваш@email.com" required>
+                </div>
+                <div class="input-group">
+                    <label for="password"><i class="fas fa-key"></i> Пароль</label>
+                    <input type="password" id="password" placeholder="Ваш пароль" required>
+                </div>
+                <button type="submit" class="submit-btn">Войти</button>
+                <p class="modal-footer">Нет аккаунта? <a href="#" class="register-link">Зарегистрироваться</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Integral Jobs: <span class="highlight">Ваша цельная карьера</span> начинается здесь</h1>
+                <p class="hero-subtitle">Мы соединяем таланты с возможностями по всему миру. Более 5000 успешных трудоустройств за год.</p>
+                <div class="hero-buttons">
+                    <a href="#application" class="btn btn-primary pulse">Найти работу</a>
+                    <a href="#application" class="btn btn-secondary">Найти специалиста</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Почему выбирают нас</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-globe-americas"></i>
+                    </div>
+                    <h3>Глобальная сеть</h3>
+                    <p>Партнеры в 25 странах мира. Помогаем с релокацией и визовой поддержкой.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Персональный подход</h3>
+                    <p>Каждому клиенту назначается персональный менеджер, который ведет проект от начала до конца.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Конфиденциальность</h3>
+                    <p>Ваши данные в безопасности. Мы никогда не передаем резюме без вашего согласия.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Карьерный рост</h3>
+                    <p>Помогаем строить карьерную стратегию и развиваться профессионально.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process -->
+    <section class="process" id="process">
+        <div class="container">
+            <h2 class="section-title">Как мы работаем</h2>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Консультация</h3>
+                    <p>Бесплатная консультация с экспертом по карьере</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Подбор</h3>
+                    <p>Анализ вакансий и подбор оптимальных вариантов</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Собеседование</h3>
+                    <p>Подготовка и организация собеседований</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Оффер</h3>
+                    <p>Переговоры по условиям и оформление трудоустройства</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Form -->
+    <section class="application" id="application">
+        <div class="container">
+            <div class="application-wrapper">
+                <div class="application-info">
+                    <h2 class="section-title">Готовы сделать следующий шаг в карьере?</h2>
+                    <p class="application-text">Оставьте свои контакты, и наш консультант свяжется с вами в ближайшее время для бесплатной консультации. Мы поможем найти работу мечты или подобрать идеального кандидата для вашей компании.</p>
+                    <div class="application-stats">
+                        <div class="stat">
+                            <h3>5000+</h3>
+                            <p>Успешных трудоустройств</p>
+                        </div>
+                        <div class="stat">
+                            <h3>98%</h3>
+                            <p>Довольных клиентов</p>
+                        </div>
+                        <div class="stat">
+                            <h3>25</h3>
+                            <p>Стран работы</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="application-form">
+                    <form action="https://formspree.io/f/mwvlkorv" method="POST" id="leadForm">
+                        <h3><i class="fas fa-paper-plane"></i> Оставить заявку</h3>
+                        
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Ваше имя*" required>
+                            <i class="fas fa-user input-icon"></i>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Номер телефона*" required 
+                                   pattern="[\+\s0-9\-\(\)]{10,20}" 
+                                   title="Введите номер в международном формате, например: +420 774 967 895">
+                            <i class="fas fa-phone input-icon"></i>
+                            <small class="input-hint">Формат: +420 774 967 895</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="text" id="country" name="country" placeholder="Страна/Город*" required>
+                            <i class="fas fa-globe input-icon"></i>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Дополнительная информация (опционально)" rows="3"></textarea>
+                            <i class="fas fa-comment input-icon" style="top: 20px;"></i>
+                        </div>
+                        
+                        <!-- Скрытые поля для Formspree -->
+                        <input type="hidden" name="_subject" value="Новая заявка с Integral Jobs">
+                        <input type="hidden" name="_language" value="ru">
+                        <input type="text" name="_gotcha" style="display:none;">
+                        
+                        <button type="submit" class="submit-application">
+                            <span>Отправить заявку</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                        <p class="form-note">Нажимая кнопку, вы соглашаетесь с обработкой персональных данных</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contacts">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="logo footer-logo">
+                        <i class="fas fa-cubes"></i>
+                        <span>Integral<span class="logo-accent">Jobs</span></span>
+                    </a>
+                    <p class="footer-about">Кадровое агентство международного уровня. Помогаем строить карьеры и развивать бизнес с 2010 года.</p>
+                    <div class="social-links">
+                        <a href="https://wa.me/420774967895" target="_blank" rel="noopener" title="Написать в WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                            <span class="social-tooltip">WhatsApp</span>
+                        </a>
+                        <a href="https://t.me/IntegralJobs" target="_blank" rel="noopener" title="Наш Telegram канал с вакансиями">
+                            <i class="fab fa-telegram"></i>
+                            <span class="social-tooltip">Telegram канал</span>
+                        </a>
+                        <a href="https://www.tiktok.com/@integraljobs" target="_blank" rel="noopener" title="Наш TikTok">
+                            <i class="fab fa-tiktok"></i>
+                            <span class="social-tooltip">TikTok</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Компания</h4>
+                    <ul>
+                        <!-- Убран пункт "Для соискателей" -->
+                        <li><a href="#process">О нас</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Контакты</h4>
+                    <ul class="footer-contacts">
+                        <li><i class="fas fa-map-marker-alt"></i> Masarykova 1087/11, Doubravka, 312 00 Plzeň, Czech Republic</li>
+                        <li><i class="fas fa-phone"></i> +420 774 967 895</li>
+                        <li><i class="fas fa-envelope"></i> info@integraljobs.cz</li>
+                        <li><i class="fas fa-clock"></i> Пн-Пт: 9:00-18:00</li>
+                        <li><i class="fab fa-telegram"></i> <a href="https://t.me/IntegralJobs" target="_blank" style="color: white; text-decoration: underline;">@IntegralJobs</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Integral Jobs. Все права защищены. <a href="https://t.me/IntegralJobs" target="_blank" style="color: var(--secondary);">Подписывайтесь на наш Telegram</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
